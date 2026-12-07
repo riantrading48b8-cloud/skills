@@ -1,6 +1,37 @@
 # skills
 
-Private library of agent skills. Copy a skill folder into the agent's skills directory to install it.
+Private library of agent skills. Copy a skill folder into the agent's skills directory to install it. Each skill folder needs its `SKILL.md`.
+
+## Install
+
+Copy the skill folder into Cursor or Claude Code:
+
+| Agent | User skills | Project skills |
+| --- | --- | --- |
+| Cursor | `~/.cursor/skills/` | `.cursor/skills/` |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
+
+```bash
+git clone https://github.com/riantrading48b8-cloud/skills.git
+
+# Cursor
+cp -R skills/grill-me ~/.cursor/skills/grill-me
+cp -R skills/prompt-optimizer ~/.cursor/skills/prompt-optimizer
+
+# Claude Code
+cp -R skills/grill-me ~/.claude/skills/grill-me
+cp -R skills/prompt-optimizer ~/.claude/skills/prompt-optimizer
+```
+
+The same paths work for `taste-skill/`, `hallmark/`, and any folder inside `jakub-skills/`. Grill Me also needs the Grill Me connector at [grill-me.ai](https://grill-me.ai).
+
+## Grill Me
+
+[`grill-me/`](grill-me/) starts an interview when the user types `GRILL ME` or a message that begins with `///`. The skill file also needs the Grill Me connector at [grill-me.ai](https://grill-me.ai).
+
+## Prompt Optimizer
+
+[`prompt-optimizer/`](prompt-optimizer/) (增强提示词) optimizes a prompt when the user types `prompt optimizer`, `/prompt-optimizer`, or a message that begins with `//`.
 
 ## Taste Skill
 
@@ -15,24 +46,7 @@ The skill folder is [`taste-skill/`](taste-skill/). It includes `SKILL.md` plus 
 
 A full install needs **Node.js 22 or newer** and **Chrome, Edge, or Chromium** on the machine that builds the page. ffmpeg is optional. Official Claude Code and Codex Stop hooks do not run from this copy, so run the finish gate yourself with `node taste-skill/scripts/gate.mjs` before handing a page over.
 
-### Install
-
-Copy the `taste-skill` folder into an agent skill directory:
-
-| Agent | User skills | Project skills |
-| --- | --- | --- |
-| Cursor | `~/.cursor/skills/` | `.cursor/skills/` |
-| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
-
-```bash
-# Cursor
-cp -R taste-skill ~/.cursor/skills/taste-skill
-cp -R taste-skill .cursor/skills/taste-skill
-
-# Claude Code
-cp -R taste-skill ~/.claude/skills/taste-skill
-cp -R taste-skill .claude/skills/taste-skill
-```
+Copy `taste-skill/` into `~/.cursor/skills/` or `.cursor/skills/` (Cursor) or `~/.claude/skills/` or `.claude/skills/` (Claude Code).
 
 ## Hallmark
 
