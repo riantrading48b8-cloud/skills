@@ -23,7 +23,7 @@ cp -R skills/grill-me ~/.claude/skills/grill-me
 cp -R skills/prompt-optimizer ~/.claude/skills/prompt-optimizer
 ```
 
-The same paths work for `taste-skill/`, `hallmark/`, and any folder inside `jakub-skills/`. Grill Me also needs the Grill Me connector at [grill-me.ai](https://grill-me.ai).
+The same paths work for `taste-skill/`, `hallmark/`, `apple-design-skill/`, and any folder inside `jakub-skills/`. Grill Me also needs the Grill Me connector at [grill-me.ai](https://grill-me.ai).
 
 ## Grill Me
 
@@ -73,3 +73,15 @@ Adapted library copy of [Jakub Krehel's skills](https://github.com/jakubkrehel/s
 - Vendored commit: `0a657eaee0c43cbc6ec32ccb92abe9a946c972a6`
 
 The collection lives in [`jakub-skills/`](jakub-skills/). The per-skill list is in [`jakub-skills/README.md`](jakub-skills/README.md). Copy one skill folder, or the whole collection, into `~/.cursor/skills/` or `.cursor/skills/` (Cursor) or `~/.claude/skills/` or `.claude/skills/` (Claude Code).
+
+## Apple Design Skill
+
+Adapted library copy of [Apple Design Skill](https://github.com/dickwu/apple-design-skill) by Peilin Wu (dickwu). It reviews iOS, macOS, and cross-platform UI/UX against Apple's Human Interface Guidelines (accessibility, typography, layout, dark mode, Liquid Glass, etc.).
+
+- Official source: https://github.com/dickwu/apple-design-skill
+- License: MIT (Copyright (c) 2026 Peilin Wu). See [`apple-design-skill/LICENSE`](apple-design-skill/LICENSE).
+- Vendored commit: `f3379aca87f2c25ce934a121aefc7c1d2e8b0cdb`
+
+The skill folder is [`apple-design-skill/`](apple-design-skill/). It includes `SKILL.md`, `references/` (123+ HIG pages), and `scripts/`.
+
+Copy `apple-design-skill/` into `~/.cursor/skills/` or `.cursor/skills/` (Cursor) or `~/.claude/skills/` or `.claude/skills/` (Claude Code).
